@@ -832,8 +832,55 @@ a.contact-item-row:hover .contact-icon {
   font-weight: 500;
 }
 
-/* Responsive */
+/* Mobile & Tablet Responsive */
 @media (max-width: 780px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  section {
+    padding: 48px 0;
+  }
+
+  /* Stack navbar cleanly & make links horizontally scrollable if needed */
+  .nav-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 14px 0;
+    gap: 10px;
+  }
+
+  .nav-links {
+    width: 100%;
+    gap: 16px;
+    font-size: 0.85rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Typography scaling */
+  h1 {
+    font-size: 2rem;
+    line-height: 1.15;
+  }
+
+  h2 {
+    font-size: 1.45rem;
+  }
+
+  p.lead {
+    font-size: 0.96rem;
+  }
+
+  /* Single-column grids */
   .hero-grid,
   .about-grid,
   .about-hero-grid,
@@ -842,6 +889,7 @@ a.contact-item-row:hover .contact-icon {
   .contact-grid,
   .projects-grid {
     grid-template-columns: 1fr;
+    gap: 28px;
   }
 
   .ar-card,
@@ -849,24 +897,72 @@ a.contact-item-row:hover .contact-icon {
     transform: none;
   }
 
-  .photo-frame {
-    max-width: 340px;
+  .ar-card {
+    padding: 26px 22px;
   }
 
+  .photo-frame {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  /* Buttons & cards */
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .hero-actions .btn-primary,
+  .hero-actions .btn-outline {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero-micro {
+    text-align: center;
+  }
+
+  .contact-form {
+    padding: 22px 18px;
+  }
+
+  .cert-card {
+    padding: 20px 18px;
+  }
+
+  .mockup-frame {
+    padding: 18px;
+    min-height: 180px;
+  }
+
+  /* Hide desktop hover preview on touch screens */
   .hover-preview {
     display: none;
   }
 
+  /* Modal fits phone screens neatly */
+  .modal-overlay {
+    padding: 12px;
+  }
+
+  .modal-card {
+    border-radius: 14px;
+    max-height: 92vh;
+  }
+
   .modal-hero {
-    height: 200px;
+    height: 180px;
   }
 
   .modal-body {
-    padding: 22px;
+    padding: 18px;
   }
 
-  .nav-links {
-    gap: 14px;
-    font-size: 0.82rem;
+  /* Footer */
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
   }
 }
